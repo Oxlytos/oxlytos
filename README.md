@@ -1,21 +1,82 @@
-## Yoo! 👋
+<h1>Salutations 👋</h1>
 
-- I'm Oscar and I'm currently attending higher vocational education at Nyköping Campus, studying .NET Development!
+<h2>I'm Oscar and I'm currently attending higher vocational education at Nyköping Campus, studying .NET Development!</h2>
 
-- Previously I've studied studied Design of Digital Games 🎮 🕹️ at BTH (Blekinge Institute of Technology) games in Unity, but now I'm looking forward to other challenges in software development! 💻👩🏻‍💻🤖
+<p>Previously I've studied studied Design of Digital Games 🎮 🕹️ at BTH (Blekinge Institute of Technology) games in Unity, but now I'm looking forward to other challenges in software development! 💻👩🏻‍💻🤖</p>
 
-- I've also got a lil' [website](https://oxlytos.github.io/) you can check out, I've put up some links to games and such 😎
+<p> I've also got a website [website](https://oxlytos.github.io/) you can check out, it contains some of the games and projects I've been a part of.</p>
 
-## General Skills
-<p align="left"> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://svelte.dev" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Svelte_Logo.svg" alt="svelte" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+## ☕︎ 💻 Currently Working On
+
+<div align="left">
+<h3> I'm currently developing a mobile app that scans the product barcodes to determine its allergens contents, with a focus on gluten 🍞 🌾(celiac disease)</h3>
+</div>
+
+---
+
+## 🖥️💽 Tech Stack
+
+<div align="left">
+
+<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
+
+
+</div>
+
+---
+
+## 🗄️ Databases & Cloud
+
+<div align="left">
+
+<img src="https://img.shields.io/badge/SQL Server/SSMS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+
+</div>
+
+---
+
+## 🔧 Version control
+<div align="left">
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</div>
+
+---
+
+## 🎨 Frontend
+
+<div align="left">
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/Razor-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+
+</div>
+
+---
+
+## 🙏 Connect with me
+
+<div align="left">
+
+<a href="https://www.linkedin.com/in/oscar-stenström-6a69591ab/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
 
 ## Education
 
 # 🏰 Nyköping Campus 2025-
 - Currently attending here!
 - C# & .NET Development
-- MYSQL
-- Azure
+- SQL Server/SSMS
+- Azure, MongoDB
+- Blazor, Razor and general web development
 - MAUI
 - Expected Graduation June 2027
 
@@ -31,7 +92,7 @@
 - HTML5 & CSS
 
 # 🎮🕹️BTH (Blekinge Institute of Technology) 2020-2023
-- Unity Projects (Standard game-dev, VR, AR)
+- Unity Projects (Standard game-dev, mobile games, VR, AR)
 - Loads of C#
 
 ## Work
