@@ -4,7 +4,7 @@
 
 <p>Previously I've studied studied Design of Digital Games 🎮 🕹️ at BTH (Blekinge Institute of Technology) games in Unity, but now I'm looking forward to other challenges in software development! 💻👩🏻‍💻🤖</p>
 
-<p> I've also got a website [website](https://oxlytos.github.io/) you can check out, it contains some of the games and projects I've been a part of.</p>
+ I've also got a website [website](https://oxlytos.github.io/) you can check out, it contains some of the games and projects I've been a part of.
 
 ## ☕︎ 💻 Currently Working On
 
@@ -69,47 +69,7 @@
 
 </div>
 
-## Education
-
-# 🏰 Nyköping Campus 2025-
-- Currently attending here!
-- C# & .NET Development
-- SQL Server/SSMS
-- Azure, MongoDB
-- Blazor, Razor and general web development
-- MAUI
-- Expected Graduation June 2027
-
-# 🍃HKR 2024-2025 (Just a programming course at Kristianstad University) 
-- Course I took while working part time as a cleaner
-- C#
-- UWP Development
-
-# 💻Astar (Komvux/Municipal Adult Education) 2023-2024
-- C# Foundations
-- Javascript
-- PHP
-- HTML5 & CSS
-
-# 🎮🕹️BTH (Blekinge Institute of Technology) 2020-2023
-- Unity Projects (Standard game-dev, mobile games, VR, AR)
-- Loads of C#
-
-## Work
-
-# ⛪ Cemetery worker (Summers of 2023, 2024, 2025)
-- Fundamental gardening work with different tools around graveyards and cemeteries
-- Working in teams to accomplish sometimes physically challenging tasks
-
-# 👩🏻‍🦯 Cleaner 2024-2025
-- Just as about as exciting as it sounds, I was a part time cleaner at the local hospital
-
-# 👨🏻‍💻Software Developer 2024 March - May
-- Intern for a couple of months, created an internal database system with Svelte as a frontend for keeping tabs on a companies inventory
-
-## 🫠 Other fun stuff
-- Encyclopedic knowledge of Pokemon games Gen I-VI
-- Big fan of The Clash and Marina
+---
 
 Find out what I'm listening to whenever by looking at the widget down below! Procured from [here](https://github.com/kittinan/spotify-github-profile).
 <p align="center">
