@@ -76,8 +76,6 @@
 Find out what I'm listening to whenever by looking at the widget down below! Procured from [here](https://github.com/kittinan/spotify-github-profile).
 <p align="center">
    
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=oxlytos&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false">
-  </a>
+ [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=oxlytos&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false)](https://github.com/kittinan/spotify-github-profile)
 </p>
 
